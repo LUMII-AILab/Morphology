@@ -2,19 +2,24 @@
 
 Paredzēts reizi ceturksnī pēc tezaurs.lv ceturkšņa laidiena datu iesaldēšanas sapakot arī Maven Central (https://central.sonatype.com/artifact/lv.ailab.morphology/morphology ) šīs pakas atjauninātu versiju
 
+Versiju numura principi, t.i., ko nozīmē versija `3.202601.0`?
+1. pozīcija mainās pie atpakaļnesavietojamām izmaiņām, pāreja no `2` uz `3` notika 2026. gada beigās sakarā ar vairākām būtiskām tagseta izmainām (neoficiālā tagseta versija ir "Tagsets 2027").
+2. pozīcija atbilst tēzaura versijai, sastāvot no gada (četri cipari) un ceturkšņa numura (divi cipari pieraduma un uzskatāmības dēļ), piemēram, `202701`
+3. pozīcija ir `0` versijām, ko izraisa jaunas tēzaura versijas iznākšana, un `1`, `2`, `3` utt. papildinājumiem starp tēzaura versijām, kas nebojā atpakaļsaviejamību.
+
 
 ## Nepieciešamie datu avoti:
 
 Jaunākie dati no tēzaura (ir pateikts, ka darba versijas dati ir gatavi, un ir piekļuve tai datu bāzei)
 
-Jaunākie Treebank / anotēto korpusu dati (https://github.com/LUMII-AILab/Treebank) 
+Jaunākie Treebank dati (https://github.com/LUMII-AILab/Treebank) – atkarībā no situācijas un vienošanās tā lielākoties ir pēdējā publiskā korpusa versija, bet, ja ir bijušas pēc tam kādas fundamentālas izmaiņas, piemēram, tagsetā, tad tiešām jāsagatavo jaunākā no Git.
 
 
 ## Vārdnīcas datu atjaunināšana
 
-Vajag rīku https://github.com/LUMII-AILab/TezaursMorphoDump.git , kuram db_config.py jānorāda strādājoša piekļuve tēzaura darba versijas Postgresql datubāzei.
+Vajag rīku https://github.com/LUMII-AILab/TezaursMorphoDump , kuram `db_config.py` jānorāda strādājoša piekļuve tēzaura darba versijas Postgresql datubāzei.
 
-Rīks sagatavos `tezaurs_lexemes.json` (vai arī `tezaurs_latgalian.json` ja skriptu laidīs ar parametru latgalian), kas jāieliek morfoloģijas pakā zem `src/main/resources/`
+Rīks sagatavos `tezaurs_lexemes.json` (vai arī `tezaurs_latgalian.json` ja skriptu laidīs ar parametru `latgalian`), kas jāieliek morfoloģijas pakā zem `src/main/resources/`
 
 Vajadzētu arī atjaunināt `Statistics.xml` failu. To no vārdnīcas un korpusa datiem (kuru atjaunināšana ir zemāk) uzģenerē skripts `CorpusProcessing.java`, tas to uzģenerēs zem projekta pamatmapes, lai to atjauninātu, tas arī jāieliek zem `src/main/resources/`
 
@@ -64,17 +69,9 @@ Izlaiž testus un paskatās vai `MorphoEvaluate` rezultātos nav būtisku procen
 
 ## Nākamie soļi pēc morfoloģijas versijas atjaunināšanas
 
-LVTager blokā (https://github.com/LUMII-AILab/LVTagger/)
-- Jāatjaunina `pom.xml` atkarības
-- `mvn clean install`vai `mvn clean install -P with-dep`, lai atsaucas uz svaigākajām atkarībām
-- Pozitīvi var būt arī apmācīt jaunu produkcijas modeli tagerim `./morpho_train.sh -production` kas uz 2025. MacbookPro iet 45min
-- Rezultātus pieraksta `MorphoCRF/morfoCRFeksperimenti.txt`
-- Produkcijas modeļus pako atsevišķā maven pakā, kas ir mapītē `morphomodel`
-- Uz Maven Central bez atkarībām publicēšana ir `mvn clean deploy`
-
-
 Webservisu blokā (https://github.com/LUMII-AILab/Webservices)
-- Jāatjaunina `pom.xml` atkarības
+- Jāatjaunina `pom.xml` atkarības (2. un 3. versijas pozīcija veidojas pēc tiem pašiem principiem kā Morphology)
+- Jāizlaiž tests `TezaursInflectResourceTest`
 - Uz Maven Central bez atkarībām publicēšana ir `mvn clean deploy`
 - Uz `api.tezaurs.lv` kopē `mvn clean install -P with-dep` rezultātu
 - `sudo service tezaurs-api restart`
