@@ -10,16 +10,18 @@ Versiju numura principi, t.i., ko nozīmē versija `3.202601.0`?
 
 ## Nepieciešamie datu avoti:
 
-Jaunākie dati no tēzaura (ir pateikts, ka darba versijas dati ir gatavi, un ir piekļuve tai datu bāzei)
+Jaunākie dati no tēzaura – ir pateikts, ka darbaversijas dati ir gatavi ņemšanai, un ir piekļuve (ssh + VPN) darbaversijas datu bāzei.
 
-Jaunākie Treebank dati (https://github.com/LUMII-AILab/Treebank) – atkarībā no situācijas un vienošanās tā lielākoties ir pēdējā publiskā korpusa versija, bet, ja ir bijušas pēc tam kādas fundamentālas izmaiņas, piemēram, tagsetā, tad tiešām jāsagatavo jaunākā no Git.
+Jaunākie Treebank dati (https://github.com/LUMII-AILab/Treebank) – atkarībā no situācijas un vienošanās šos datus parasti atjauno vai nu uz Treebank versiju vai uz kādām fundamentālām izmaiņām, piemēram, tagsetā, nevis uz morforīku laidienu.
 
 
 ## Vārdnīcas datu atjaunināšana
 
-Vajag rīku https://github.com/LUMII-AILab/TezaursMorphoDump , kuram `db_config.py` jānorāda strādājoša piekļuve tēzaura darba versijas Postgresql datubāzei.
-
-Rīks sagatavos `tezaurs_lexemes.json` (vai arī `tezaurs_latgalian.json` ja skriptu laidīs ar parametru `latgalian`), kas jāieliek morfoloģijas pakā zem `src/main/resources/`
+Vajag rīku https://github.com/LUMII-AILab/TezaursMorphoDump , kuram `db_config.py` jānorāda strādājoša piekļuve tēzaura darba versijas Postgresql datubāzei:
+- Komanda `python -m tezaurs_dump release` vai `python -m tezaurs_dump Latvian release` sagatavos `tezaurs_lexemes.jsonl`.
+- Komanda `python -m tezaurs_dump Latgalian release` sagtavps `tezaurs_latgalian.jsonl`.
+- Abus šos failus jāieliek morfoloģijas pakā zem `src/main/resources/`.
+Šīs komandas sagatavo nomarķēs leksikonus kā Tēzaura versijas. Ja nepieciešams izveidot SNAPSHOT versiju ar leksikonu no starpversiju datubāzes satura, jālieto attiecīgās komandas bez parametra `release`, lai birka leksikona pirmajā rindā neradītu maldīgu iespaidu par būšanu taisītam no stabilās Tēzaura versijas (dokumenta rakstīšanas brīdī Tēzaura datubāze pati nesatur informāciju par to, vai ir stabilā versija vai nav, starpversijas metadatos satur vienkārši nākamās versijas birku, tāpēc šī nianse jāšķir eksporta laikā).
 
 Vajadzētu arī atjaunināt `Statistics.xml` failu. To no vārdnīcas un korpusa datiem (kuru atjaunināšana ir zemāk) uzģenerē skripts `CorpusProcessing.java`, tas to uzģenerēs zem projekta pamatmapes, lai to atjauninātu, tas arī jāieliek zem `src/main/resources/`
 
@@ -69,7 +71,12 @@ Izlaiž testus un paskatās vai `MorphoEvaluate` rezultātos nav būtisku procen
 
 ## Nākamie soļi pēc morfoloģijas versijas atjaunināšanas
 
-Webservisu blokā (https://github.com/LUMII-AILab/Webservices)
+**ParRuna-morphotranscriber** (https://github.com/LUMII-AILab/ParRuna-morphotranscriber) versijas publicēšana
+- Jāatjaunina `pom.xml` atkarības (2. un 3. versijas pozīcija veidojas pēc tiem pašiem principiem kā Morphology)
+- Kādi testi? TODO: atjaunot šo sadaļu, kad būs zināmas nianses
+- Uz Maven Central bez atkarībām publicēšana ir `mvn clean deploy`
+
+**Webservices** (https://github.com/LUMII-AILab/Webservices) versijas publicēšana
 - Jāatjaunina `pom.xml` atkarības (2. un 3. versijas pozīcija veidojas pēc tiem pašiem principiem kā Morphology)
 - Jāizlaiž tests `TezaursInflectResourceTest`
 - Uz Maven Central bez atkarībām publicēšana ir `mvn clean deploy`

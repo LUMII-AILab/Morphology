@@ -5295,7 +5295,7 @@ līdz	spsd	līdz	m-d199-p91s1w16
 dienai	ncfsd4	diena	m-d199-p91s1w18
 viņas	pp3fsgn	viņa	m-d199-p91s1w19
 dzīve	ncfsn5	dzīve	m-d199-p91s1w20
-bija	vcnisi30an	būt	m-d199-p91s1w21
+bija	vanisi30an	būt	m-d199-p91s1w21
 bijusi	vcnpdfsnasnpn	būt	m-d199-p91s1w22
 gluži	r0	gluži	m-d199-p91s1w23
 ikdienišķa	afsnnp	ikdienišķs	m-d199-p91s1w24
@@ -11987,7 +11987,7 @@ parādījis	vmnpdmsnasnpn	parādīt	m-p423-p4s2w2
 ka	cs	ka	m-p423-p4s2w4
 šāds	pd0msnn	šāds	m-p423-p4s2w5
 uzskats	ncmsn1	uzskats	m-p423-p4s2w6
-ir	vcnipi30an	būt	m-p423-p4s2w7
+ir	vanipi30an	būt	m-p423-p4s2w7
 bijis	vcnpdmsnasnpn	būt	m-p423-p4s2w8
 maldinošs	vmnpdmsnapnpn	maldināt	m-p423-p4s2w9
 <g />
@@ -12698,7 +12698,7 @@ ievārījumam	ncmsd1	ievārījums	m-p3532-p6s3w5
 <g />
 ,	zc	,	m-p3532-p6s3w6
 nemaz	r0	nemaz	m-p3532-p6s3w7
-nav	vcnipi30ay	būt	m-p3532-p6s3w8
+nav	vanipi30ay	būt	m-p3532-p6s3w8
 jābūt	vcnd0i00an	būt	m-p3532-p6s3w9
 pilnīgi	rp	pilnīgi	m-p3532-p6s3w10
 gatavām	afpdnp	gatavs	m-p3532-p6s3w11
@@ -13792,7 +13792,7 @@ saldāka	afsnnc	salds	m-p8504-p8s6w14
 <s>
 Savulaik	r0	savulaik	m-p9649-p2s1w1
 kolekcija	ncfsn4	kolekcija	m-p9649-p2s1w2
-bijusi	vanpdfsnasnpn	būt	m-p9649-p2s1w3
+bijusi	vcnpdfsnasnpn	būt	m-p9649-p2s1w3
 apskatāma	vmnpdfsnppnpn	apskatīt	m-p9649-p2s1w4
 Mazirbes	npfsg5	Mazirbe	m-p9649-p2s1w5
 internātpamatskolas	ncfsg4	internātpamatskola	m-p9649-p2s1w6
@@ -13808,7 +13808,7 @@ vairākkārt	r0	vairākkārt	m-p9649-p2s1w14
 pārvietota	vmnpdfsnpsnpn	pārvietot	m-p9649-p2s1w15
 un	cc	un	m-p9649-p2s1w16
 nav	vanipi30ay	būt	m-p9649-p2s1w17
-bijusi	vanpdfsnasnpn	būt	m-p9649-p2s1w18
+bijusi	vcnpdfsnasnpn	būt	m-p9649-p2s1w18
 pieejama	vmnpdfsnppnpn	pieiet	m-p9649-p2s1w19
 apskatei	ncfsd5	apskate	m-p9649-p2s1w20
 <g />
@@ -14453,7 +14453,7 @@ vecākiem	ncmpd1	vecāks	m-p680-p14s4w45
 ka	cs	ka	m-p680-p14s4w47
 tas	pd3msnn	tas	m-p680-p14s4w48
 viņam	pp3msdn	viņš	m-p680-p14s4w49
-nav	vcnipi30ay	būt	m-p680-p14s4w50
+nav	vanipi30ay	būt	m-p680-p14s4w50
 bijis	vcnpdmsnasnpn	būt	m-p680-p14s4w51
 vajadzīgs	amsnnp	vajadzīgs	m-p680-p14s4w52
 <g />
@@ -19288,7 +19288,7 @@ auditoram	ncmsd1	auditors	m-p3740-p6s1w8
 ,	zc	,	m-p3740-p6s1w9
 un	cc	un	m-p3740-p6s1w10
 viņš	pp3msnn	viņš	m-p3740-p6s1w11
-ir	vcnipi30an	būt	m-p3740-p6s1w12
+ir	vanipi30an	būt	m-p3740-p6s1w12
 bijis	vcnpdmsnasnpn	būt	m-p3740-p6s1w13
 "	zq	"	m-p3740-p6s1w14
 <g />
@@ -21892,7 +21892,7 @@ pie	spsg	pie	m-d211-p221s1w28
 Metējs	ncmsn1	metējs	m-d211-p221s2w1
 nekad	r0	nekad	m-d211-p221s2w2
 neesmu	vanipi1say	būt	m-d211-p221s2w3
-bijis	vanpdmsnasnpn	būt	m-d211-p221s2w4
+bijis	vcnpdmsnasnpn	būt	m-d211-p221s2w4
 <g />
 .	zs	.	m-d211-p221s2w5
 </s>
@@ -24823,7 +24823,7 @@ pēdējie	ampnyp	pēdējais	m-p8569-p4s1w4
 mēneši	ncmpn2	mēnesis	m-p8569-p4s1w5
 aktierim	ncmsd2	aktieris	m-p8569-p4s1w6
 nav	vanipi30ay	būt	m-p8569-p4s1w7
-bijuši	vanpdmpnasnpn	būt	m-p8569-p4s1w8
+bijuši	vcnpdmpnasnpn	būt	m-p8569-p4s1w8
 viegli	ampnnp	viegli	m-p8569-p4s1w9
 <g />
 .	zs	.	m-p8569-p4s1w10
@@ -27499,7 +27499,7 @@ atzina	vmnis130an	atzīt	m-p17938-p3s3w4
 ,	zc	,	m-p17938-p3s3w5
 ka	cs	ka	m-p17938-p3s3w6
 šis	pd3msnn	šis	m-p17938-p3s3w7
-ir	vcnipi30an	būt	m-p17938-p3s3w8
+ir	vanipi30an	būt	m-p17938-p3s3w8
 bijis	vcnpdmsnasnpn	būt	m-p17938-p3s3w9
 interesants	amsnnp	interesants	m-p17938-p3s3w10
 gadījums	ncmsn1	gadījums	m-p17938-p3s3w11
@@ -27901,7 +27901,7 @@ apmērā	ncmsl1	apmērs	m-s55-p10s3w13
 .	zs	.	m-s55-p10s3w14
 </s>
 <s>
-Bailes	ncfdn5	bailes	m-z31-p41s1w1
+Bailes	ncfpn5	baile	m-z31-p41s1w1
 no	spsg	no	m-z31-p41s1w2
 tā	pd3msgn	tas	m-z31-p41s1w3
 <g />
@@ -30804,7 +30804,7 @@ uzskata	vmnip330an	uzskatīt	m-p18397-p4s2w3
 ,	zc	,	m-p18397-p4s2w4
 ka	cs	ka	m-p18397-p4s2w5
 slepkavība	ncfsn4	slepkavība	m-p18397-p4s2w6
-bijusi	vcnpdfsnasnpn	būt	m-p18397-p4s2w7
+bijusi	vanpdfsnasnpn	būt	m-p18397-p4s2w7
 rūpīgi	rp	rūpīgi	m-p18397-p4s2w8
 plānota	vmnpdfsnpsnpn	plānot	m-p18397-p4s2w9
 <g />
@@ -31175,7 +31175,7 @@ visticamāk	rs	ticami	m-p2823-p1s4w10
 ,	zc	,	m-p2823-p1s4w11
 paši	pg0mpnn	pats	m-p2823-p1s4w12
 toreiz	r0	toreiz	m-p2823-p1s4w13
-ir	vcnipi30an	būt	m-p2823-p1s4w14
+ir	vanipi30an	būt	m-p2823-p1s4w14
 bijuši	vcnpdmpnasnpn	būt	m-p2823-p1s4w15
 daļa	ncfsn4	daļa	m-p2823-p1s4w16
 no	sppd	no	m-p2823-p1s4w17
@@ -34254,7 +34254,7 @@ astraalais	amsnyp	astrāls	m-d198-p52s2w19
 kjermenis	ncmsn2	ķermenis	m-d198-p52s2w20
 <g />
 ,	zc	,	m-d198-p52s2w21
-bailes	ncfdn5	bailes	m-d198-p52s2w22
+bailes	ncfpn5	baile	m-d198-p52s2w22
 pat	q	pat	m-d198-p52s2w23
 iedomaaties	vmyn02000n	iedomāties	m-d198-p52s2w24
 <g />
@@ -41344,7 +41344,7 @@ Piemēram	ncmsd1	piemērs	m-p8040-p7s1w2
 šī	pd3msgn	šis	m-p8040-p7s1w4
 gada	ncmsg1	gads	m-p8040-p7s1w5
 augusts	ncmsn1	augusts	m-p8040-p7s1w6
-ir	vcnipi30an	būt	m-p8040-p7s1w7
+ir	vanipi30an	būt	m-p8040-p7s1w7
 bijis	vcnpdmsnasnpn	būt	m-p8040-p7s1w8
 viens	mcmsn	viens	m-p8040-p7s1w9
 no	spsd	no	m-p8040-p7s1w10
@@ -43017,7 +43017,7 @@ vienmēr	r0	vienmēr	m-p19944-p2s1w16
 ir	vanipi30an	būt	m-p19944-p2s1w17
 bijušas	vmnpdfpnasnpn	būt	m-p19944-p2s1w18
 lielas	afpnnp	liels	m-p19944-p2s1w19
-bailes	ncfdn5	bailes	m-p19944-p2s1w20
+bailes	ncfpn5	baile	m-p19944-p2s1w20
 no	spsg	no	m-p19944-p2s1w21
 Maestro	ncm000	maestro	m-p19944-p2s1w22
 <g />
@@ -46689,7 +46689,7 @@ gadam	ncmsd1	gads	m-p10533-p1s2w34
 I.	yp	I.	m-p10533-p1s2w35
 <g />
 Nikolajeva	npfsn4	Nikolajeva	m-p10533-p1s2w36
-bijusi	vanpdfsnasnpn	būt	m-p10533-p1s2w37
+bijusi	vcnpdfsnasnpn	būt	m-p10533-p1s2w37
 Mežvidu	ncmpg3	mežvidus	m-p10533-p1s2w38
 pamatskolas	ncfsg4	pamatskola	m-p10533-p1s2w39
 direktore	ncfsn5	direktore	m-p10533-p1s2w40
@@ -47474,7 +47474,7 @@ hipohondriju	ncfsa4	hipohondrija	m-p5339-p4s2w4
 <s>
 Hipohondrija	ncfsn4	hipohondrija	m-p5339-p4s3w1
 ir	vcnipi30an	būt	m-p5339-p4s3w2
-bailes	ncfdn5	bailes	m-p5339-p4s3w3
+bailes	ncfpn5	baile	m-p5339-p4s3w3
 saslimt	vmnn01000n	saslimt	m-p5339-p4s3w4
 <g />
 .	zs	.	m-p5339-p4s3w5
@@ -64209,7 +64209,7 @@ guļvietu	ncfsa4	guļvieta	m-d135-p233s1w22
 <s>
 Es	pp10snn	es	m-d211-p1224s1w1
 neesmu	vanipi1say	būt	m-d211-p1224s1w2
-bijis	vanpdmsnasnpn	būt	m-d211-p1224s1w3
+bijis	vcnpdmsnasnpn	būt	m-d211-p1224s1w3
 "	zq	"	m-d211-p1224s1w4
 <g />
 formas	ncfsg4	forma	m-d211-p1224s1w5
@@ -65694,7 +65694,7 @@ Savienībai	ncfsd4	savienība	m-z102-p1s1w4
 ES	yp	ES	m-z102-p1s1w6
 <g />
 )	zb	)	m-z102-p1s1w7
-ir	vcnipi30an	būt	m-z102-p1s1w8
+ir	vanipi30an	būt	m-z102-p1s1w8
 bijis	vcnpdmsnasnpn	būt	m-z102-p1s1w9
 ārpolitiski	r0	ārpolitiski	m-z102-p1s1w10
 un	cc	un	m-z102-p1s1w11
@@ -66762,7 +66762,7 @@ ka	cs	ka	m-p16685-p7s2w7
 Džeksones	npfsg5	Džeksone	m-p16685-p7s2w8
 ģimene	ncfsn5	ģimene	m-p16685-p7s2w9
 ar	sppd	ar	m-p16685-p7s2w10
-bailēm	ncfdd5	bailes	m-p16685-p7s2w11
+bailēm	ncfpd5	baile	m-p16685-p7s2w11
 gaidot	vmnrp300an	gaidīt	m-p16685-p7s2w12
 analīžu	ncfpg5	analīze	m-p16685-p7s2w13
 rezultātus	ncmpa1	rezultāts	m-p16685-p7s2w14
@@ -67045,7 +67045,7 @@ novērots	vmnpdmsnpsnpn	novērot	m-p10156-p3s9w16
 <g />
 ,	zc	,	m-p10156-p3s9w17
 tas	pd3msnn	tas	m-p10156-p3s9w18
-ir	vcnipi30an	būt	m-p10156-p3s9w19
+ir	vanipi30an	būt	m-p10156-p3s9w19
 bijis	vcnpdmsnasnpn	būt	m-p10156-p3s9w20
 nekustīgs	amsnnp	nekustīgs	m-p10156-p3s9w21
 <g />
@@ -68201,7 +68201,7 @@ pieredzes	ncfsg5	pieredze	m-p3297-p8s8w3
 Ja	cs	ja	m-p3297-p8s9w1
 pirmā	mofsn	pirmais	m-p3297-p8s9w2
 laulība	ncfsn4	laulība	m-p3297-p8s9w3
-bijusi	vanpdfsnasnpn	būt	m-p3297-p8s9w4
+bijusi	vcnpdfsnasnpn	būt	m-p3297-p8s9w4
 neveiksmīga	afsnnp	neveiksmīgs	m-p3297-p8s9w5
 <g />
 ,	zc	,	m-p3297-p8s9w6
@@ -68995,7 +68995,7 @@ Un	cc	un	m-p3297-p11s10w1
 nes	vmnip130an	nest	m-p3297-p11s10w2
 sev	px000dn	sevis	m-p3297-p11s10w3
 līdzi	r0	līdzi	m-p3297-p11s10w4
-bailes	ncfda5	bailes	m-p3297-p11s10w5
+bailes	ncfpa5	baile	m-p3297-p11s10w5
 <g />
 ,	zc	,	m-p3297-p11s10w6
 šaubas	ncfda4	šaubas	m-p3297-p11s10w7
@@ -69108,7 +69108,7 @@ sievietes	ncfsg5	sieviete	m-p3297-p11s17w14
 mētāšanās	ncfsnr	mētāšanās	m-p3297-p11s17w15
 vairs	r0	vairs	m-p3297-p11s17w16
 nav	vanipi30ay	būt	m-p3297-p11s17w17
-bijusi	vanpdfsnasnpn	būt	m-p3297-p11s17w18
+bijusi	vcnpdfsnasnpn	būt	m-p3297-p11s17w18
 pieņemama	vmnpdfsnppnpn	pieņemt	m-p3297-p11s17w19
 <g />
 .	zs	.	m-p3297-p11s17w20
@@ -69177,7 +69177,7 @@ domā	vmnip230an	domāt	m-p3297-p12s4w2
 <g />
 ,	zc	,	m-p3297-p12s4w3
 ka	cs	ka	m-p3297-p12s4w4
-nav	vcnipi30ay	būt	m-p3297-p12s4w5
+nav	vanipi30ay	būt	m-p3297-p12s4w5
 bijušas	vcnpdfpnasnpn	būt	m-p3297-p12s4w6
 pietiekoši	rp	pietiekoši	m-p3297-p12s4w7
 labas	afpnnp	labs	m-p3297-p12s4w8
@@ -69237,7 +69237,7 @@ Nereti	r0	nereti	m-p3297-p12s6w2
 šis	pd3msnn	šis	m-p3297-p12s6w3
 vīrietis	ncmsn2	vīrietis	m-p3297-p12s6w4
 nemaz	r0	nemaz	m-p3297-p12s6w5
-nav	vcnipi30ay	būt	m-p3297-p12s6w6
+nav	vanipi30ay	būt	m-p3297-p12s6w6
 bijis	vcnpdmsnasnpn	būt	m-p3297-p12s6w7
 tā	r0	tā	m-p3297-p12s6w8
 vērts	amsnnp	vērts	m-p3297-p12s6w9
@@ -70891,7 +70891,7 @@ vecākiem	ncmpd1	vecāks	m-p3297-p20s4w12
 <g />
 ,	zc	,	m-p3297-p20s4w13
 kurš	pr0msnn	kurš	m-p3297-p20s4w14
-ir	vcnipi30an	būt	m-p3297-p20s4w15
+ir	vanipi30an	būt	m-p3297-p20s4w15
 palicis	vcnpdmsnasnpn	palikt	m-p3297-p20s4w16
 viens	mcmsn	viens	m-p3297-p20s4w17
 <g />
@@ -71092,7 +71092,7 @@ neuzticēšanos	ncfsar	neuzticēšanās	m-p3297-p22s8w2
 <s>
 Arī	q	arī	m-p3297-p22s9w1
 par	sppd	par	m-p3297-p22s9w2
-bailēm	ncfdd5	bailes	m-p3297-p22s9w3
+bailēm	ncfpd5	baile	m-p3297-p22s9w3
 <g />
 .	zs	.	m-p3297-p22s9w4
 </s>
@@ -81058,7 +81058,7 @@ draugi	ncmpn1	draugs	m-p18968-p2s1w8
 ,	zc	,	m-p18968-p2s1w10
 lietus	ncmsg3	lietus	m-p18968-p2s1w11
 dēļ	spsg	dēļ	m-p18968-p2s1w12
-neesot	vcnrpi00ay	būt	m-p18968-p2s1w13
+neesot	vanrpi00ay	būt	m-p18968-p2s1w13
 bijis	vcnpdmsnasnpn	būt	m-p18968-p2s1w14
 iespējams	amsnnp	iespējams	m-p18968-p2s1w15
 darbināt	vmnn03000n	darbināt	m-p18968-p2s1w16
@@ -83866,7 +83866,7 @@ plāni	ncmpn1	plāns	m-z88-p56s1w11
 ,	zc	,	m-z88-p56s1w12
 kādai	pi0fsdn	kāda	m-z88-p56s1w13
 būtu	vanc0i00an	būt	m-z88-p56s1w14
-jābūt	vand0i00an	būt	m-z88-p56s1w15
+jābūt	vcnd0i00an	būt	m-z88-p56s1w15
 vāciešu	ncmpg2	vācietis	m-z88-p56s1w16
 sadarbībai	ncfsd4	sadarbība	m-z88-p56s1w17
 ar	sppd	ar	m-z88-p56s1w18
@@ -91957,7 +91957,7 @@ Visādā	afslnp	visāds	m-d200-p102s6w1
 ziņā	ncfsl4	ziņa	m-d200-p102s6w2
 tam	pd3msdn	tas	m-d200-p102s6w3
 ir	vanipi30an	būt	m-d200-p102s6w4
-jābūt	vand0i00an	būt	m-d200-p102s6w5
+jābūt	vcnd0i00an	būt	m-d200-p102s6w5
 kaut	q	kaut	m-d200-p102s6w6
 kam	pi000dn	kas	m-d200-p102s6w7
 zaļam	amsdnp	zaļš	m-d200-p102s6w8
@@ -115629,7 +115629,7 @@ struktūra	ncfsn4	struktūra	m-p11008-p16s2w12
 <s>
 Es	pp10snn	es	m-p11008-p16s3w1
 vienmēr	r0	vienmēr	m-p11008-p16s3w2
-esmu	vcnipi1san	būt	m-p11008-p16s3w3
+esmu	vanipi1san	būt	m-p11008-p16s3w3
 bijis	vcnpdmsnasnpn	būt	m-p11008-p16s3w4
 ļoti	r0	ļoti	m-p11008-p16s3w5
 strukturēts	vmnpdmsnpsnpn	strukturēt	m-p11008-p16s3w6
@@ -116702,7 +116702,7 @@ nav	vmnipi30ay	būt	m-p6946-p14s1w3
 </s>
 <s>
 Katram	pg0msdn	katrs	m-p6946-p14s2w1
-ir	vcnipi30an	būt	m-p6946-p14s2w2
+ir	vanipi30an	būt	m-p6946-p14s2w2
 jābūt	vcnd0i00an	būt	m-p6946-p14s2w3
 pašam	pg0msdn	pats	m-p6946-p14s2w4
 savam	ps0msdn	savs	m-p6946-p14s2w5
@@ -117536,7 +117536,7 @@ spējas	ncfpa4	spēja	m-p15102-p3s2w28
 <s>
 Tomēr	cc	tomēr	m-p15102-p3s3w1
 ES	yp	ES	m-p15102-p3s3w2
-ir	vcnipi30an	būt	m-p15102-p3s3w3
+ir	vanipi30an	būt	m-p15102-p3s3w3
 jābūt	vcnd0i00an	būt	m-p15102-p3s3w4
 gatavai	afsdnp	gatavs	m-p15102-p3s3w5
 rīkoties	vmyn02000n	rīkoties	m-p15102-p3s3w6
@@ -121886,7 +121886,7 @@ uzsver	vmnip130an	uzsvērt	m-z82-p31s7w10
 ,	zc	,	m-z82-p31s7w11
 ka	cs	ka	m-z82-p31s7w12
 ir	vanipi30an	būt	m-z82-p31s7w13
-bijis	vanpdmsnasnpn	būt	m-z82-p31s7w14
+bijis	vcnpdmsnasnpn	būt	m-z82-p31s7w14
 aprakstītās	vmnpdfsgpsypn	aprakstīt	m-z82-p31s7w15
 situācijas	ncfsg4	situācija	m-z82-p31s7w16
 liecinieks	ncmsn1	liecinieks	m-z82-p31s7w17
@@ -122670,7 +122670,7 @@ novērtējam	vmnip21pan	novērtēt	m-p17992-p7s2w7
 ,	zc	,	m-p17992-p7s2w8
 lai	cs	lai	m-p17992-p7s2w9
 padodamies	vmyipi1pan	padoties	m-p17992-p7s2w10
-bailēm	ncfdd5	bailes	m-p17992-p7s2w11
+bailēm	ncfpd5	baile	m-p17992-p7s2w11
 <g />
 ,	zc	,	m-p17992-p7s2w12
 lai	cs	lai	m-p17992-p7s2w13
@@ -127626,7 +127626,7 @@ kokteili	ncmsa2	kokteilis	m-p13478-p1s2w8
 <g />
 ,	zc	,	m-p13478-p1s2w9
 kam	pr000dn	kas	m-p13478-p1s2w10
-jābūt	vcnd0i00an	būt	m-p13478-p1s2w11
+jābūt	vand0i00an	būt	m-p13478-p1s2w11
 samaisītam	vmnpdmsdpsnpn	samaisīt	m-p13478-p1s2w12
 <g />
 ,	zc	,	m-p13478-p1s2w13
@@ -131123,7 +131123,7 @@ samazināta	vmnpdfsnpsnpn	samazināt	m-p1494-p5s16w11
 ,	zc	,	m-p1494-p5s16w12
 atkal	r0	atkal	m-p1494-p5s16w13
 visiem	pg0mpdn	viss	m-p1494-p5s16w14
-bijis	vanpdmsnasnpn	būt	m-p1494-p5s16w15
+bijis	vcnpdmsnasnpn	būt	m-p1494-p5s16w15
 auksti	rp	auksti	m-p1494-p5s16w16
 <g />
 .	zs	.	m-p1494-p5s16w17
@@ -137046,7 +137046,7 @@ organizācijas	ncfsg4	organizācija	m-z107-p96s3w5
 izveidošanas	ncfsg4	izveidošana	m-z107-p96s3w6
 sākotnējais	amsnyp	sākotnējs	m-z107-p96s3w7
 iemesls	ncmsn1	iemesls	m-z107-p96s3w8
-ir	vcnipi30an	būt	m-z107-p96s3w9
+ir	vanipi30an	būt	m-z107-p96s3w9
 bijis	vcnpdmsnasnpn	būt	m-z107-p96s3w10
 veidot	vmnn02000n	veidot	m-z107-p96s3w11
 kolektīvu	amsanp	kolektīvs	m-z107-p96s3w12
@@ -140951,7 +140951,7 @@ ka	cs	ka	m-p2797-p4s5w13
 tas	pd3msnn	tas	m-p2797-p4s5w14
 visu	pg0msan	viss	m-p2797-p4s5w15
 mūžu	ncmsa1	mūžs	m-p2797-p4s5w16
-ir	vcnipi30an	būt	m-p2797-p4s5w17
+ir	vanipi30an	būt	m-p2797-p4s5w17
 bijis	vcnpdmsnasnpn	būt	m-p2797-p4s5w18
 Vientulība	ncfsn4	vientulība	m-p2797-p4s5w19
 <g />
@@ -143450,7 +143450,7 @@ sliktāk	rc	slikti	m-p147-p10s2w16
 kā	cs	kā	m-p147-p10s2w17
 pašreiz	r0	pašreiz	m-p147-p10s2w18
 nekad	r0	nekad	m-p147-p10s2w19
-nav	vcnipi30ay	būt	m-p147-p10s2w20
+nav	vanipi30ay	būt	m-p147-p10s2w20
 bijis	vcnpdmsnasnpn	būt	m-p147-p10s2w21
 <g />
 ,	zc	,	m-p147-p10s2w22
@@ -156969,7 +156969,7 @@ nozīme	ncfsn5	nozīme	m-p152-p12s1w8
 </s>
 <s>
 Teātris	ncmsn2	teātris	m-p152-p13s1w1
-ir	vcnipi30an	būt	m-p152-p13s1w2
+ir	vanipi30an	būt	m-p152-p13s1w2
 kļuvis	vcnpdmsnasnpn	kļūt	m-p152-p13s1w3
 specifiskāks	amsnnc	specifisks	m-p152-p13s1w4
 <g />
@@ -169362,7 +169362,7 @@ Munafs	npmsn1	Munafs	m-p5577-p7s1w7
 video	ncm000	video	m-p5577-p7s1w8
 uzņemšanas	ncfsg4	uzņemšana	m-p5577-p7s1w9
 laikā	ncmsl1	laiks	m-p5577-p7s1w10
-neesot	vcnrpi00ay	būt	m-p5577-p7s1w11
+neesot	vanrpi00ay	būt	m-p5577-p7s1w11
 bijis	vcnpdmsnasnpn	būt	m-p5577-p7s1w12
 Leto	np0000	Leto	m-p5577-p7s1w13
 darbinieks	ncmsn1	darbinieks	m-p5577-p7s1w14
@@ -170169,7 +170169,7 @@ peldēs	vmnif330an	peldēt	m-d107-p97s3w6
 <s>
 Ja	cs	ja	m-d107-p97s4w1
 cilvēki	ncmpn1	cilvēks	m-d107-p97s4w2
-būtu	vcnc0i00an	būt	m-d107-p97s4w3
+būtu	vanc0i00an	būt	m-d107-p97s4w3
 bijuši	vcnpdmpnasnpn	būt	m-d107-p97s4w4
 gudrāki	ampnnc	gudrs	m-d107-p97s4w5
 <g />
@@ -175431,7 +175431,7 @@ baidās	vmyip330an	baidīties	m-s96-p3s2w14
 ,	zc	,	m-s96-p3s2w15
 bet	cc	bet	m-s96-p3s2w16
 ikvienām	pg0fpdn	ikviena	m-s96-p3s2w17
-bailēm	ncfdd5	bailes	m-s96-p3s2w18
+bailēm	ncfpd5	baile	m-s96-p3s2w18
 no	spsg	no	m-s96-p3s2w19
 atklātas	vmnpdfsgpsnpn	atklāt	m-s96-p3s2w20
 diskusijas	ncfsg4	diskusija	m-s96-p3s2w21
@@ -182602,7 +182602,7 @@ gada	ncmsg1	gads	m-p19372-p6s1w7
 centralizētā	vmnpdmsgpsypn	centralizēt	m-p19372-p6s1w8
 eksāmena	ncmsg1	eksāmens	m-p19372-p6s1w9
 saturs	ncmsn1	saturs	m-p19372-p6s1w10
-bijis	vcnpdmsnasnpn	būt	m-p19372-p6s1w11
+bijis	vanpdmsnasnpn	būt	m-p19372-p6s1w11
 neizsvērts	vmnpdmsnpsnpy	izsvērt	m-p19372-p6s1w12
 <g />
 ,	zc	,	m-p19372-p6s1w13
@@ -184775,7 +184775,7 @@ cilvēki	ncmpn1	cilvēks	m-p542-p17s19w43
 <s>
 Tādi	pd0mpnn	tāds	m-p542-p17s20w1
 lizumnieši	ncmpn2	lizumnietis	m-p542-p17s20w2
-ir	vcnipi30an	būt	m-p542-p17s20w3
+ir	vanipi30an	būt	m-p542-p17s20w3
 bijuši	vcnpdmpnasnpn	būt	m-p542-p17s20w4
 vienmēr	r0	vienmēr	m-p542-p17s20w5
 <g />
@@ -184957,7 +184957,7 @@ gadus	ncmpa1	gads	m-p7081-p6s2w6
 </s>
 <s>
 Sievietei	ncfsd5	sieviete	m-d124-p200s1w1
-bailes	ncfdn5	bailes	m-d124-p200s1w2
+bailes	ncfpn5	baile	m-d124-p200s1w2
 pazuda	vmnis130an	pazust	m-d124-p200s1w3
 <g />
 ,	zc	,	m-d124-p200s1w4
@@ -192444,7 +192444,7 @@ piedevas	ncfpn4	piedeva	m-z25-p32s1w11
 <g />
 ,	zc	,	m-z25-p32s1w12
 kas	pr000nn	kas	m-z25-p32s1w13
-kļuvušas	vmnpdfpnasnpn	kļūt	m-z25-p32s1w14
+kļuvušas	vcnpdfpnasnpn	kļūt	m-z25-p32s1w14
 par	sppd	par	m-z25-p32s1w15
 barības	ncfsg4	barība	m-z25-p32s1w16
 komponentiem	ncmpd1	komponents	m-z25-p32s1w17
@@ -193717,7 +193717,7 @@ ka	cs	ka	m-p15725-p3s1w9
 jebkuram	pi0msdn	jebkurš	m-p15725-p3s1w10
 Latvijas	npfsg4	Latvija	m-p15725-p3s1w11
 pilsonim	ncmsd2	pilsonis	m-p15725-p3s1w12
-ir	vcnipi30an	būt	m-p15725-p3s1w13
+ir	vanipi30an	būt	m-p15725-p3s1w13
 jābūt	vcnd0i00an	būt	m-p15725-p3s1w14
 gudram	amsdnp	gudrs	m-p15725-p3s1w15
 un	cc	un	m-p15725-p3s1w16
@@ -194496,7 +194496,7 @@ ka	cs	ka	m-p119-p12s1w12
 ne	q	ne	m-p119-p12s1w13
 visiem	pg0mpdn	viss	m-p119-p12s1w14
 obligāti	rp	obligāti	m-p119-p12s1w15
-būtu	vcnc0i00an	būt	m-p119-p12s1w16
+būtu	vanc0i00an	būt	m-p119-p12s1w16
 jābūt	vcnd0i00an	būt	m-p119-p12s1w17
 ar	spsa	ar	m-p119-p12s1w18
 augstāko	afsayc	augsts	m-p119-p12s1w19
@@ -195883,7 +195883,7 @@ skaļumā	ncmsl1	skaļums	m-p13865-p4s7w21
 varēja	vonis330an	varēt	m-p13865-p4s7w23
 izjust	vmnn01000n	izjust	m-p13865-p4s7w24
 pat	q	pat	m-p13865-p4s7w25
-bailes	ncfda5	bailes	m-p13865-p4s7w26
+bailes	ncfpa5	baile	m-p13865-p4s7w26
 <g />
 .	zs	.	m-p13865-p4s7w27
 </s>
@@ -196546,7 +196546,7 @@ operācijas	ncfsg4	operācija	m-p8271-p2s5w3
 un	cc	un	m-p8271-p2s5w4
 procedūras	ncfsg4	procedūra	m-p8271-p2s5w5
 mērķis	ncmsn2	mērķis	m-p8271-p2s5w6
-ir	vcnipi30an	būt	m-p8271-p2s5w7
+ir	vanipi30an	būt	m-p8271-p2s5w7
 bijis	vcnpdmsnasnpn	būt	m-p8271-p2s5w8
 viens	mcmsn	viens	m-p8271-p2s5w9
 –	zd	–	m-p8271-p2s5w10
@@ -199902,7 +199902,7 @@ kuģa	ncmsg2	kuģis	m-p5311-p7s3w20
 Tallink	np0000	Tallink	m-p5311-p7s3w22
 <g />
 »	zq	"	m-p5311-p7s3w23
-ir	vcnipi30an	būt	m-p5311-p7s3w24
+ir	vanipi30an	būt	m-p5311-p7s3w24
 bijusi	vcnpdfsnasnpn	būt	m-p5311-p7s3w25
 personīga	afsnnp	personīgs	m-p5311-p7s3w26
 atriebība	ncfsn4	atriebība	m-p5311-p7s3w27
@@ -200339,7 +200339,7 @@ Un	cc	un	m-p2801-p3s1w1
 šoreiz	r0	šoreiz	m-p2801-p3s1w2
 šīs	pd3fpnn	šī	m-p2801-p3s1w3
 paniskās	afpnyp	panisks	m-p2801-p3s1w4
-bailes	ncfdn5	bailes	m-p2801-p3s1w5
+bailes	ncfpn5	baile	m-p2801-p3s1w5
 no	spsg	no	m-p2801-p3s1w6
 visa	pg0msgn	viss	m-p2801-p3s1w7
 <g />
@@ -200407,7 +200407,7 @@ liela	afsnnp	liels	m-p2801-p3s2w48
 .	zs	.	m-p2801-p3s2w49
 </s>
 <s>
-Bailes	ncfdn5	bailes	m-p2801-p3s3w1
+Bailes	ncfpn5	baile	m-p2801-p3s3w1
 no	spsg	no	m-p2801-p3s3w2
 vilšanās	ncfsgr	vilšanās	m-p2801-p3s3w3
 pret	spsa	pret	m-p2801-p3s3w4
@@ -200447,7 +200447,7 @@ gan	q	gan	m-p2801-p3s5w12
 veidojot	vmnpu0000000n	veidot	m-p2801-p3s5w14
 karjeru	ncfsa4	karjera	m-p2801-p3s5w15
 ,	zc	,	m-p2801-p3s5w16
-esmu	vcnipi1san	būt	m-p2801-p3s5w17
+esmu	vanipi1san	būt	m-p2801-p3s5w17
 bijusi	vcnpdfsnasnpn	būt	m-p2801-p3s5w18
 spontāna	afsnnp	spontāns	m-p2801-p3s5w19
 <g />
@@ -200461,7 +200461,7 @@ kļūstu	vcnip11san	kļūt	m-p2801-p3s5w25
 ,	zc	,	m-p2801-p3s5w26
 jo	cs	jo	m-p2801-p3s5w27
 lielākas	afpnnc	liels	m-p2801-p3s5w28
-bailes	ncfdn5	bailes	m-p2801-p3s5w29
+bailes	ncfpn5	baile	m-p2801-p3s5w29
 manī	pp10sln	es	m-p2801-p3s5w30
 rodas	vmyip130an	rasties	m-p2801-p3s5w31
 <g />
@@ -200507,7 +200507,7 @@ nezvana	vmnip330ay	zvanīt	m-p2801-p3s8w5
 ...	zs	...	m-p2801-p3s8w6
 </s>
 <s>
-Bailēs	ncfdl5	bailes	m-p2801-p3s9w1
+Bailēs	ncfpl5	baile	m-p2801-p3s9w1
 dzīvojot	vmnpu0000000n	dzīvot	m-p2801-p3s9w2
 ,	zc	,	m-p2801-p3s9w3
 var	vonip330an	varēt	m-p2801-p3s9w4
@@ -200530,7 +200530,7 @@ nav	vcnipi30ay	būt	m-p2801-p3s10w9
 vērts	amsnnp	vērts	m-p2801-p3s10w10
 domāt	vmnn02000n	domāt	m-p2801-p3s10w11
 par	sppd	par	m-p2801-p3s10w12
-bailēm	ncfdd5	bailes	m-p2801-p3s10w13
+bailēm	ncfpd5	baile	m-p2801-p3s10w13
 <g />
 ,	zc	,	m-p2801-p3s10w14
 ir	vanipi30an	būt	m-p2801-p3s10w15
@@ -200559,7 +200559,7 @@ baidies	vmyip32san	baidīties	m-p2801-p3s11w14
 ?	zs	?	m-p2801-p3s11w15
 </s>
 <s>
-Bailes	ncfda5	bailes	m-p2801-p3s12w1
+Bailes	ncfpa5	baile	m-p2801-p3s12w1
 arī	q	arī	m-p2801-p3s12w2
 var	vonip330an	varēt	m-p2801-p3s12w3
 izlabot	vmnn02000n	izlabot	m-p2801-p3s12w4
@@ -203679,7 +203679,7 @@ jāpiegādā	vmnd0200an	piegādāt	m-p2790-p7s4w18
 lai	cs	lai	m-p2790-p7s4w20
 vai	q	vai	m-p2790-p7s4w21
 kādi	pi0mpnn	kāds	m-p2790-p7s4w22
-būtu	vcnc0i00an	būt	m-p2790-p7s4w23
+būtu	vanc0i00an	būt	m-p2790-p7s4w23
 bijuši	vcnpdmpnasnpn	būt	m-p2790-p7s4w24
 transportēšanas	ncfsg4	transportēšana	m-p2790-p7s4w25
 apstākļi	ncmpn2	apstāklis	m-p2790-p7s4w26
@@ -219425,7 +219425,7 @@ nav	vcnipi30ay	būt	m-p354-p27s3w18
 .	zs	.	m-p354-p27s3w19
 </s>
 <s>
-Nav	vcnipi30ay	būt	m-p354-p27s4w1
+Nav	vanipi30ay	būt	m-p354-p27s4w1
 jābūt	vcnd0i00an	būt	m-p354-p27s4w2
 lielam	amsdnp	liels	m-p354-p27s4w3
 speciālistam	ncmsd1	speciālists	m-p354-p27s4w4
@@ -220713,7 +220713,7 @@ imunitāte	ncfsn5	imunitāte	m-p14173-p18s2w7
 <g />
 ,	zc	,	m-p14173-p18s2w8
 kontakts	ncmsn1	kontakts	m-p14173-p18s2w9
-ir	vcnipi30an	būt	m-p14173-p18s2w10
+ir	vanipi30an	būt	m-p14173-p18s2w10
 bijis	vcnpdmsnasnpn	būt	m-p14173-p18s2w11
 īslaicīgs	amsnnp	īslaicīgs	m-p14173-p18s2w12
 un	cc	un	m-p14173-p18s2w13
@@ -221141,8 +221141,8 @@ par	spsa	par	m-p14173-p24s1w27
 tuberkulozes	ncfsg5	tuberkuloze	m-p14173-p24s1w28
 simptomiem	ncmpd1	simptoms	m-p14173-p24s1w29
 vai	cc	vai	m-p14173-p24s1w30
-ir	vcnipi30an	būt	m-p14173-p24s1w31
-bijis	vcnpdmsnasnpn	būt	m-p14173-p24s1w32
+ir	vanipi30an	būt	m-p14173-p24s1w31
+bijis	vmnpdmsnasnpn	būt	m-p14173-p24s1w32
 kontakts	ncmsn1	kontakts	m-p14173-p24s1w33
 ar	spsa	ar	m-p14173-p24s1w34
 tuberkulozes	ncfsg5	tuberkuloze	m-p14173-p24s1w35
@@ -225428,8 +225428,8 @@ lielveikalā	ncmsl1	lielveikals	m-p14157-p9s5w9
 <g />
 ,	zc	,	m-p14157-p9s5w10
 ēdienam	ncmsd1	ēdiens	m-p14157-p9s5w11
-būtu	vcnc0i00an	būt	m-p14157-p9s5w12
-jābūt	vcnd0i00an	būt	m-p14157-p9s5w13
+būtu	vanc0i00an	būt	m-p14157-p9s5w12
+jābūt	vand0i00an	būt	m-p14157-p9s5w13
 gatavotam	vmnpdmsdpsnpn	gatavot	m-p14157-p9s5w14
 mājās	ncfpl4	māja	m-p14157-p9s5w15
 <g />
@@ -226665,7 +226665,7 @@ atskārš	vmnip130an	atskārst	m-d219-p8s2w9
 ,	zc	,	m-d219-p8s2w10
 cik	r0	cik	m-d219-p8s2w11
 nejēdzīga	afsnnp	nejēdzīgs	m-d219-p8s2w12
-ir	vcnipi30an	būt	m-d219-p8s2w13
+ir	vanipi30an	būt	m-d219-p8s2w13
 kļuvusi	vcnpdfsnasnpn	kļūt	m-d219-p8s2w14
 reālā	afsnyp	reāls	m-d219-p8s2w15
 <g />
@@ -228994,7 +228994,7 @@ aktrisi	ncfsa5	aktrise	m-p6654-p1s1w12
 Emīliju	npfsa4	Emīlija	m-p6654-p1s1w13
 Blantu	npfsa4	Blanta	m-p6654-p1s1w14
 ,	zc	,	m-p6654-p1s1w15
-bijis	vcnpdmsnasnpn	būt	m-p6654-p1s1w16
+bijis	vanpdmsnasnpn	būt	m-p6654-p1s1w16
 kā	cs	kā	m-p6654-p1s1w17
 apsēsts	vmnpdmsnpsnpn	apsēst	m-p6654-p1s1w18
 ar	spsa	ar	m-p6654-p1s1w19
@@ -232327,7 +232327,7 @@ sakot	vmnpu0000000n	sacīt	m-p139-p21s2w12
 <g />
 ,	zc	,	m-p139-p21s2w13
 virsuzdevumam	ncmsd1	virsuzdevums	m-p139-p21s2w14
-ir	vcnipi30an	būt	m-p139-p21s2w15
+ir	vanipi30an	būt	m-p139-p21s2w15
 jābūt	vcnd0i00an	būt	m-p139-p21s2w16
 rūpēm	ncfpd5	rūpe	m-p139-p21s2w17
 par	spsa	par	m-p139-p21s2w18
@@ -232746,7 +232746,7 @@ amata	ncmsg1	amats	m-p139-p32s1w5
 kandidātam	ncmsd1	kandidāts	m-p139-p32s1w6
 noteikti	rp	noteikti	m-p139-p32s1w7
 vēl	q	vēl	m-p139-p32s1w8
-jābūt	vand0i00an	būt	m-p139-p32s1w9
+jābūt	vcnd0i00an	būt	m-p139-p32s1w9
 mierīgam	amsdnp	mierīgs	m-p139-p32s1w10
 un	cc	un	m-p139-p32s1w11
 nosvērtam	vmnpdmsdpsnpn	nosvērt	m-p139-p32s1w12
@@ -238948,7 +238948,7 @@ tikai	q	tikai	m-p13916-p3s3w28
 tāds	pd0msnn	tāds	m-p13916-p3s3w29
 pirmais	momsn	pirmais	m-p13916-p3s3w30
 iespaids	ncmsn1	iespaids	m-p13916-p3s3w31
-bijis	vanpdmsnasnpn	būt	m-p13916-p3s3w32
+bijis	vcnpdmsnasnpn	būt	m-p13916-p3s3w32
 <g />
 .	zs	.	m-p13916-p3s3w33
 </s>
@@ -244126,7 +244126,7 @@ vidū	ncmsl3	vidus	m-p18488-p2s1w15
 Nekustamo	ampgyp	nekustams	m-p2890-p1s1w1
 īpašumu	ncmpg1	īpašums	m-p2890-p1s1w2
 cenām	ncfpd4	cena	m-p2890-p1s1w3
-būtu	vcnc0i00an	būt	m-p2890-p1s1w4
+būtu	vanc0i00an	būt	m-p2890-p1s1w4
 jābūt	vcnd0i00an	būt	m-p2890-p1s1w5
 samērojamām	vmnpdfpdppnpn	samērot	m-p2890-p1s1w6
 ar	sppd	ar	m-p2890-p1s1w7
@@ -244711,7 +244711,7 @@ versijas	ncfpn4	versija	m-c28-p6s5w30
 </s>
 <s>
 Tas	pd3msnn	tas	m-c28-p6s6w1
-ir	vcnipi30an	būt	m-c28-p6s6w2
+ir	vanipi30an	būt	m-c28-p6s6w2
 bijis	vcnpdmsnasnpn	būt	m-c28-p6s6w3
 kāds	pi0msnn	kāds	m-c28-p6s6w4
 agrāks	amsnnc	agrs	m-c28-p6s6w5
@@ -247271,7 +247271,7 @@ ir	vcnipi30an	būt	m-c60-p19s7w4
 vienkārši	rp	vienkārši	m-c60-p19s7w5
 –	zd	–	m-c60-p19s7w6
 tai	pd3fsdn	tā	m-c60-p19s7w7
-ir	vcnipi30an	būt	m-c60-p19s7w8
+ir	vanipi30an	būt	m-c60-p19s7w8
 jākļūst	vcnd0100an	kļūt	m-c60-p19s7w9
 gaiši	rp	gaiši	m-c60-p19s7w10
 rozā	a00000	rozā	m-c60-p19s7w11
@@ -248424,7 +248424,7 @@ dzīvot	vmnn02000n	dzīvot	m-p6474-p12s2w3
 <s>
 Neaudziniet	vmnm032pay	audzināt	m-p6474-p12s3w1
 viņos	pp3mpln	viņš	m-p6474-p12s3w2
-bailes	ncfda5	bailes	m-p6474-p12s3w3
+bailes	ncfpa5	baile	m-p6474-p12s3w3
 un	cc	un	m-p6474-p12s3w4
 nepārliecību	ncfsa4	nepārliecība	m-p6474-p12s3w5
 par	spsa	par	m-p6474-p12s3w6
@@ -248434,14 +248434,14 @@ sevi	px000an	sevis	m-p6474-p12s3w7
 </s>
 <s>
 Jūsu	pp20pgn	jūs	m-p6474-p12s4w1
-bailes	ncfdn5	bailes	m-p6474-p12s4w2
+bailes	ncfpn5	baile	m-p6474-p12s4w2
 nespēj	vonip130ay	spēt	m-p6474-p12s4w3
 pasargāt	vmnn02000n	pasargāt	m-p6474-p12s4w4
 <g />
 .	zs	.	m-p6474-p12s4w5
 </s>
 <s>
-Bailes	ncfdn5	bailes	m-p6474-p12s5w1
+Bailes	ncfpn5	baile	m-p6474-p12s5w1
 spēj	vonip130an	spēt	m-p6474-p12s5w2
 tikai	q	tikai	m-p6474-p12s5w3
 iznīcināt	vmnn03000n	iznīcināt	m-p6474-p12s5w4
@@ -256513,7 +256513,7 @@ tam	pd3msdn	tas	m-p17395-p12s7w6
 <g />
 ,	zc	,	m-p17395-p12s7w7
 kā	r0	kā	m-p17395-p12s7w8
-būtu	vcnc0i00an	būt	m-p17395-p12s7w9
+būtu	vanc0i00an	būt	m-p17395-p12s7w9
 jābūt	vcnd0i00an	būt	m-p17395-p12s7w10
 un	cc	un	m-p17395-p12s7w11
 kā	r0	kā	m-p17395-p12s7w12
@@ -257892,7 +257892,7 @@ sistēmu	ncfsa4	sistēma	m-p17395-p26s4w7
 .	zs	.	m-p17395-p26s4w8
 </s>
 <s>
-Ir	vcnipi30an	būt	m-p17395-p26s5w1
+Ir	vanipi30an	būt	m-p17395-p26s5w1
 jābūt	vcnd0i00an	būt	m-p17395-p26s5w2
 tā	r0	tā	m-p17395-p26s5w3
 <g />
@@ -261530,7 +261530,7 @@ miers	ncmvn1	miers	m-d1292-p3s1w12
 </s>
 <s>
 Diktātam	ncmsd1	diktāts	m-d1292-p3s2w1
-jābūt	vand0i00an	būt	m-d1292-p3s2w2
+jābūt	vcnd0i00an	būt	m-d1292-p3s2w2
 aptuveni	rp	aptuveni	m-d1292-p3s2w3
 trīssimt	mc0p0	trīssimt	m-d1292-p3s2w4
 vārdu	ncmpg1	vārds	m-d1292-p3s2w5
@@ -264142,7 +264142,7 @@ ka	cs	ka	m-p693-p3s2w5
 agrāk	rc	agri	m-p693-p3s2w6
 svētki	ncmdn1	svētki	m-p693-p3s2w7
 būtu	vanc0i00an	būt	m-p693-p3s2w8
-bijuši	vanpdmpnasnpn	būt	m-p693-p3s2w9
+bijuši	vcnpdmpnasnpn	būt	m-p693-p3s2w9
 klusi	rp	klusi	m-p693-p3s2w10
 un	cc	un	m-p693-p3s2w11
 mierīgi	rp	mierīgi	m-p693-p3s2w12
@@ -264222,7 +264222,7 @@ dzīvesveidu	ncmsa1	dzīvesveids	m-p16768-p3s2w15
 tādējādi	r0	tādējādi	m-p16768-p3s2w17
 sabiedrībā	ncfsl4	sabiedrība	m-p16768-p3s2w18
 sējot	vmnpu0000000n	sēt	m-p16768-p3s2w19
-bailes	ncfda5	bailes	m-p16768-p3s2w20
+bailes	ncfpa5	baile	m-p16768-p3s2w20
 un	cc	un	m-p16768-p3s2w21
 sašķeltību	ncfsa4	sašķeltība	m-p16768-p3s2w22
 <g />
@@ -266885,7 +266885,7 @@ analizēt	vmnn02000n	analizēt	m-p3300-p32s2w2
 un	cc	un	m-p3300-p32s2w3
 saprast	vmnn01000n	saprast	m-p3300-p32s2w4
 savas	ps0fpan	sava	m-p3300-p32s2w5
-bailes	ncfda5	bailes	m-p3300-p32s2w6
+bailes	ncfpa5	baile	m-p3300-p32s2w6
 <g />
 .	zs	.	m-p3300-p32s2w7
 </s>
@@ -266984,7 +266984,7 @@ piemēram	ncmsd1	piemērs	m-p3300-p32s10w3
 <g />
 ,	zc	,	m-p3300-p32s10w4
 ir	vmnipi30an	būt	m-p3300-p32s10w5
-bailes	ncfdn5	bailes	m-p3300-p32s10w6
+bailes	ncfpn5	baile	m-p3300-p32s10w6
 pirms	sppd	pirms	m-p3300-p32s10w7
 pirmizrādēm	ncfpd5	pirmizrāde	m-p3300-p32s10w8
 <g />
@@ -266994,7 +266994,7 @@ pirmizrādēm	ncfpd5	pirmizrāde	m-p3300-p32s10w8
 Tās	pd3fpnn	tā	m-p3300-p32s11w1
 ir	vcnipi30an	būt	m-p3300-p32s11w2
 nenormālas	afpnnp	nenormāls	m-p3300-p32s11w3
-bailes	ncfdn5	bailes	m-p3300-p32s11w4
+bailes	ncfpn5	baile	m-p3300-p32s11w4
 <g />
 !	zs	!	m-p3300-p32s11w5
 </s>
@@ -267058,7 +267058,7 @@ paziņoja	vmnis230an	paziņot	m-p7062-p8s1w14
 ,	zc	,	m-p7062-p8s1w15
 ka	cs	ka	m-p7062-p8s1w16
 dziedātājs	ncmsn1	dziedātājs	m-p7062-p8s1w17
-esot	vcnrpi00an	būt	m-p7062-p8s1w18
+esot	vanrpi00an	būt	m-p7062-p8s1w18
 bijis	vcnpdmsnasnpn	būt	m-p7062-p8s1w19
 viņai	pp3fsdn	viņa	m-p7062-p8s1w20
 neuzticīgs	amsnnp	neuzticīgs	m-p7062-p8s1w21
@@ -272299,7 +272299,7 @@ gadījumi	ncmpn1	gadījums	m-p6517-p6s2w4
 ,	zc	,	m-p6517-p6s2w5
 kad	r0	kad	m-p6517-p6s2w6
 Deps	npmsn1	Deps	m-p6517-p6s2w7
-esot	vcnrpi00an	būt	m-p6517-p6s2w8
+esot	vanrpi00an	būt	m-p6517-p6s2w8
 bijis	vcnpdmsnasnpn	būt	m-p6517-p6s2w9
 pret	spsa	pret	m-p6517-p6s2w10
 viņu	pp3fsan	viņa	m-p6517-p6s2w11
@@ -273205,7 +273205,7 @@ parlamentā	ncmsl1	parlaments	m-s19-p126s2w16
 <g />
 ,	zc	,	m-s19-p126s2w17
 tas	pd3msnn	tas	m-s19-p126s2w18
-būtu	vcnc0i00an	būt	m-s19-p126s2w19
+būtu	vanc0i00an	būt	m-s19-p126s2w19
 bijis	vcnpdmsnasnpn	būt	m-s19-p126s2w20
 nepareizi	rp	nepareizi	m-s19-p126s2w21
 <g />
@@ -275109,7 +275109,7 @@ brīžus	ncmpa2	brīdis	m-p5234-p11s3w6
 ,	zc	,	m-p5234-p11s3w7
 bet	cc	bet	m-p5234-p11s3w8
 arī	q	arī	m-p5234-p11s3w9
-bailes	ncfda5	bailes	m-p5234-p11s3w10
+bailes	ncfpa5	baile	m-p5234-p11s3w10
 un	cc	un	m-p5234-p11s3w11
 paniku	ncfsa4	panika	m-p5234-p11s3w12
 <g />
@@ -277771,7 +277771,7 @@ iekšpusē	ncfsl5	iekšpuse	m-p2645-p4s2w18
 .	zs	.	m-p2645-p4s2w19
 </s>
 <s>
-Bijis	vcnpdmsnasnpn	būt	m-p2645-p4s3w1
+Bijis	vanpdmsnasnpn	būt	m-p2645-p4s3w1
 izkritis	vmnpdmsnasnpn	izkrist	m-p2645-p4s3w2
 arī	q	arī	m-p2645-p4s3w3
 kāds	pi0msnn	kāds	m-p2645-p4s3w4
@@ -285867,7 +285867,7 @@ tēvam	ncmsd1	tēvs	m-p5978-p3s1w12
 ,	zc	,	m-p5978-p3s1w13
 kurš	pr0msnn	kurš	m-p5978-p3s1w14
 nekad	r0	nekad	m-p5978-p3s1w15
-nav	vcnipi30ay	būt	m-p5978-p3s1w16
+nav	vanipi30ay	būt	m-p5978-p3s1w16
 bijis	vcnpdmsnasnpn	būt	m-p5978-p3s1w17
 viņas	pp3fsgn	viņa	m-p5978-p3s1w18
 dzīves	ncfsg5	dzīve	m-p5978-p3s1w19
@@ -287702,7 +287702,7 @@ aptaujās	ncfpl4	aptauja	m-p503-p7s2w36
 <s>
 Un	cc	un	m-p503-p7s3w1
 to	pd3mpgn	tas	m-p503-p7s3w2
-nav	vcnipi30ay	būt	m-p503-p7s3w3
+nav	vanipi30ay	būt	m-p503-p7s3w3
 bijis	vcnpdmsnasnpn	būt	m-p503-p7s3w4
 mazums	ncmsn1	mazums	m-p503-p7s3w5
 <g />
@@ -288324,7 +288324,7 @@ Slam	xf	Slam	m-p16912-p5s3w9
 "	zq	"	m-p16912-p5s3w10
 turnīrā	ncmsl1	turnīrs	m-p16912-p5s3w11
 un	cc	un	m-p16912-p5s3w12
-neesmu	vcnipi1say	būt	m-p16912-p5s3w13
+neesmu	vanipi1say	būt	m-p16912-p5s3w13
 bijis	vcnpdmsnasnpn	būt	m-p16912-p5s3w14
 pasaules	ncfsg5	pasaule	m-p16912-p5s3w15
 pirmā	mofsn	pirmais	m-p16912-p5s3w16
@@ -291207,7 +291207,7 @@ jādotē	vmnd0200an	dotēt	m-p3762-p44s4w6
 ,	zc	,	m-p3762-p44s4w7
 un	cc	un	m-p3762-p44s4w8
 tai	pd3fsdn	tā	m-p3762-p44s4w9
-ir	vcnipi30an	būt	m-p3762-p44s4w10
+ir	vanipi30an	būt	m-p3762-p44s4w10
 jābūt	vcnd0i00an	būt	m-p3762-p44s4w11
 lielākā	amslnc	liels	m-p3762-p44s4w12
 mērā	ncmsl1	mērs	m-p3762-p44s4w13
@@ -295217,7 +295217,7 @@ audzināja	vmnis330an	audzināt	m-d1020-p14s5w4
 <s>
 Bet	cc	bet	m-d1020-p14s6w1
 šoreiz	r0	šoreiz	m-d1020-p14s6w2
-būtu	vcnc0i00an	būt	m-d1020-p14s6w3
+būtu	vanc0i00an	būt	m-d1020-p14s6w3
 bijis	vcnpdmsnasnpn	būt	m-d1020-p14s6w4
 laimīgs	amsnnp	laimīgs	m-d1020-p14s6w5
 <g />
@@ -298318,7 +298318,7 @@ sarunām	ncfpd4	saruna	m-p21-p10s4w17
 </s>
 <s>
 Tās	pd3fpnn	tā	m-p21-p10s5w1
-esot	vcnrpi00an	būt	m-p21-p10s5w2
+esot	vanrpi00an	būt	m-p21-p10s5w2
 bijušas	vcnpdfpnasnpn	būt	m-p21-p10s5w3
 pavisam	r0	pavisam	m-p21-p10s5w4
 reālas	afpanp	reāls	m-p21-p10s5w5
@@ -299239,7 +299239,7 @@ kritums	ncmsn1	kritums	m-z46-p7s9w5
 <s>
 Visizteiktākais	vmnpdmsnpsysn	izteikt	m-z46-p7s10w1
 tas	pd3msnn	tas	m-z46-p7s10w2
-ir	vcnipi30an	būt	m-z46-p7s10w3
+ir	vanipi30an	būt	m-z46-p7s10w3
 bijis	vcnpdmsnasnpn	būt	m-z46-p7s10w4
 Čehijas	npfsg4	Čehija	m-z46-p7s10w5
 Republikā	ncfsl4	republika	m-z46-p7s10w6
@@ -299497,7 +299497,7 @@ nenoliedzama	vmnpdfsnppnpy	noliegt	m-z46-p9s3w6
 un	cc	un	m-z46-p9s3w8
 tas	pd3msnn	tas	m-z46-p9s3w9
 varētu	vonc0300an	varēt	m-z46-p9s3w10
-būt	vcnn0i000n	būt	m-z46-p9s3w11
+būt	vann0i000n	būt	m-z46-p9s3w11
 bijis	vcnpdmsnasnpn	būt	m-z46-p9s3w12
 par	spsa	par	m-z46-p9s3w13
 pamatu	ncmsa1	pamats	m-z46-p9s3w14
@@ -300480,7 +300480,7 @@ izmaiņas	ncfpn4	izmaiņa	m-z46-p16s3w8
 pedagoģisko	ampgyp	pedagoģisks	m-z46-p16s3w9
 darbinieku	ncmpg1	darbinieks	m-z46-p16s3w10
 skaitā	ncmsl1	skaits	m-z46-p16s3w11
-ir	vcnipi30an	būt	m-z46-p16s3w12
+ir	vanipi30an	būt	m-z46-p16s3w12
 bijušas	vcnpdfpnasnpn	būt	m-z46-p16s3w13
 visai	r0	visai	m-z46-p16s3w14
 nelielas	afpnnp	neliels	m-z46-p16s3w15
@@ -303883,7 +303883,7 @@ viņas	pp3fsgn	viņa	m-d1270-p5s5w13
 ,	zc	,	m-d1270-p5s5w15
 mani	pp10san	es	m-d1270-p5s5w16
 pārņem	vmnip130an	pārņemt	m-d1270-p5s5w17
-bailes	ncfdn5	bailes	m-d1270-p5s5w18
+bailes	ncfpn5	baile	m-d1270-p5s5w18
 <g />
 ,	zc	,	m-d1270-p5s5w19
 ka	cs	ka	m-d1270-p5s5w20
@@ -306131,7 +306131,7 @@ to	pd3msan	tas	m-p151-p6s3w28
 ,	zc	,	m-p151-p6s3w29
 kādam	pr0msdn	kāds	m-p151-p6s3w30
 būtu	vanc0i00an	būt	m-p151-p6s3w31
-jābūt	vand0i00an	būt	m-p151-p6s3w32
+jābūt	vcnd0i00an	būt	m-p151-p6s3w32
 tālākajam	amsdyc	tāls	m-p151-p6s3w33
 Baltijas	npfsg4	Baltija	m-p151-p6s3w34
 valstu	ncfpg6	valsts	m-p151-p6s3w35
@@ -314778,7 +314778,7 @@ iedomājušies	vmypdmpnasnpn	iedomāties	m-s25-p7s10w5
 ka	cs	ka	m-s25-p7s10w7
 Šekspīrs	npmsn1	Šekspīrs	m-s25-p7s10w8
 ir	vanipi30an	būt	m-s25-p7s10w9
-bijis	vanpdmsnasnpn	būt	m-s25-p7s10w10
+bijis	vcnpdmsnasnpn	būt	m-s25-p7s10w10
 bērns	ncmsn1	bērns	m-s25-p7s10w11
 <g />
 ,	zc	,	m-s25-p7s10w12
@@ -317719,7 +317719,7 @@ dotības	ncfpn4	dotība	m-s25-p19s1w10
 <s>
 Nu	q	nu	m-s25-p19s2w1
 mums	pp10pdn	mēs	m-s25-p19s2w2
-ir	vcnipi30an	būt	m-s25-p19s2w3
+ir	vanipi30an	būt	m-s25-p19s2w3
 jābūt	vcnd0i00an	būt	m-s25-p19s2w4
 uzmanīgiem	ampdnp	uzmanīgs	m-s25-p19s2w5
 <g />
@@ -325643,7 +325643,7 @@ prasmīgāk	rc	prasmīgi	m-p11468-p3s3w21
 <s>
 Tad	r0	tad	m-p11468-p3s4w1
 arī	q	arī	m-p11468-p3s4w2
-ir	vcnipi30an	būt	m-p11468-p3s4w3
+ir	vanipi30an	būt	m-p11468-p3s4w3
 jābūt	vcnd0i00an	būt	m-p11468-p3s4w4
 uzmanīgiem	ampdnp	uzmanīgs	m-p11468-p3s4w5
 <g />
@@ -326421,7 +326421,7 @@ salīdzināt	vmnn03000n	salīdzināt	m-p1810-p3s2w7
 <g />
 ,	zc	,	m-p1810-p3s2w8
 kā	r0	kā	m-p1810-p3s2w9
-ir	vcnipi30an	būt	m-p1810-p3s2w10
+ir	vanipi30an	būt	m-p1810-p3s2w10
 bijis	vcnpdmsnasnpn	būt	m-p1810-p3s2w11
 citugad	r0	citugad	m-p1810-p3s2w12
 <g />
@@ -327618,7 +327618,7 @@ cimdos	ncmpl1	cimds	m-d1027-p11s2w20
 ,	zc	,	m-d1027-p11s2w21
 kas	pr000nn	kas	m-d1027-p11s2w22
 reiz	r0	reiz	m-d1027-p11s2w23
-bijuši	vanpdmpnasnpn	būt	m-d1027-p11s2w24
+bijuši	vcnpdmpnasnpn	būt	m-d1027-p11s2w24
 sniegbalti	ampnnp	sniegbalts	m-d1027-p11s2w25
 <g />
 ,	zc	,	m-d1027-p11s2w26
@@ -329144,7 +329144,7 @@ pļavu	ncfsa4	pļava	m-d28-p241s1w18
 <g />
 ,	zc	,	m-d28-p241s1w19
 un	cc	un	m-d28-p241s1w20
-bailes	ncfdn5	bailes	m-d28-p241s1w21
+bailes	ncfpn5	baile	m-d28-p241s1w21
 atkāpās	vmyis130an	atkāpties	m-d28-p241s1w22
 <g />
 .	zs	.	m-d28-p241s1w23
