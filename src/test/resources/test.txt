@@ -4485,7 +4485,7 @@ aktivitātes	ncfpn5	aktivitāte	m-p9460-p1s3w51
 aizvadītajā	vmnpdmslpsypn	aizvadīt	m-p9460-p1s3w52
 akadēmiskajā	amslyp	akadēmisks	m-p9460-p1s3w53
 gadā	ncmsl1	gads	m-p9460-p1s3w54
-ir	vcnipi30an	būt	m-p9460-p1s3w55
+ir	vanipi30an	būt	m-p9460-p1s3w55
 bijušas	vcnpdfpnasnpn	būt	m-p9460-p1s3w56
 nozīmīgas	afpnnp	nozīmīgs	m-p9460-p1s3w57
 Liepājai	npfsd4	Liepāja	m-p9460-p1s3w58
@@ -4766,7 +4766,7 @@ Kanēļa	ncmsg2	kanēlis	m-d181-p187s3w1
 rauši	ncmpn2	rausis	m-d181-p187s3w2
 nekad	r0	nekad	m-d181-p187s3w3
 nav	vanipi30ay	būt	m-d181-p187s3w4
-bijuši	vanpdmpnasnpn	būt	m-d181-p187s3w5
+bijuši	vcnpdmpnasnpn	būt	m-d181-p187s3w5
 veiksmīgi	ampnnp	veiksmīgs	m-d181-p187s3w6
 cīnītāji	ncmpn1	cīnītājs	m-d181-p187s3w7
 <g />
@@ -4995,7 +4995,7 @@ domā	vmnip230an	domāt	m-d186-p226s2w2
 ka	cs	ka	m-d186-p226s2w4
 Pēteris	npmsn2	Pēteris	m-d186-p226s2w5
 I	xn	I	m-d186-p226s2w6
-nav	vcnipi30ay	būt	m-d186-p226s2w7
+nav	vanipi30ay	būt	m-d186-p226s2w7
 bijusi	vcnpdfsnasnpn	būt	m-d186-p226s2w8
 tik	r0	tik	m-d186-p226s2w9
 smalka	afsnnp	smalks	m-d186-p226s2w10
@@ -7135,7 +7135,7 @@ ka	cs	ka	m-p6455-p4s1w4
 režisoram	ncmsd1	režisors	m-p6455-p4s1w5
 Lī	np0000	Lī	m-p6455-p4s1w6
 Danielsam	npmsd1	Danielss	m-p6455-p4s1w7
-esot	vcnrpi00an	būt	m-p6455-p4s1w8
+esot	vanrpi00an	būt	m-p6455-p4s1w8
 šķitusi	vcnpdfsnasnpn	šķist	m-p6455-p4s1w9
 «	zq	"	m-p6455-p4s1w10
 <g />
@@ -8862,8 +8862,8 @@ būvēšanu	ncfsa4	būvēšana	m-p3738-p4s1w14
 Tobrīd	r0	tobrīd	m-p3738-p4s2w1
 gan	q	gan	m-p3738-p4s2w2
 vēl	r0	vēl	m-p3738-p4s2w3
-nav	vcnipi30ay	būt	m-p3738-p4s2w4
-bijis	vcnpdmsnasnpn	būt	m-p3738-p4s2w5
+nav	vanipi30ay	būt	m-p3738-p4s2w4
+bijis	vanpdmsnasnpn	būt	m-p3738-p4s2w5
 izlemts	vmnpdmsnpsnpn	izlemt	m-p3738-p4s2w6
 <g />
 ,	zc	,	m-p3738-p4s2w7
@@ -12657,7 +12657,7 @@ nozīmē	vmnip230an	nozīmēt	m-p135-p15s1w2
 ,	zc	,	m-p135-p15s1w3
 ka	cs	ka	m-p135-p15s1w4
 tiem	pd3mpdn	tas	m-p135-p15s1w5
-nav	vcnipi30ay	būt	m-p135-p15s1w6
+nav	vanipi30ay	būt	m-p135-p15s1w6
 jābūt	vcnd0i00an	būt	m-p135-p15s1w7
 pierādījumiem	ncmpd1	pierādījums	m-p135-p15s1w8
 <g />
@@ -13503,7 +13503,7 @@ mala	ncfsn4	mala	m-d115-p59s6w3
 </s>
 <s>
 Nav	vmnipi30ay	būt	m-d115-p59s7w1
-baiļu	ncfdg5	bailes	m-d115-p59s7w2
+baiļu	ncfpg5	baile	m-d115-p59s7w2
 iekrist	vmnn01000n	iekrist	m-d115-p59s7w3
 ūdenī	ncmsl2	ūdens	m-d115-p59s7w4
 <g />
@@ -17206,7 +17206,7 @@ bada	ncmsg1	bads	m-d1291-Mazais-princis-p24s3w22
 ,	zc	,	m-d1291-Mazais-princis-p24s3w23
 slāpēm	ncfdd5	slāpes	m-d1291-Mazais-princis-p24s3w24
 vai	cc	vai	m-d1291-Mazais-princis-p24s3w25
-bailēm	ncfdd5	bailes	m-d1291-Mazais-princis-p24s3w26
+bailēm	ncfpd5	baile	m-d1291-Mazais-princis-p24s3w26
 <g />
 .	zs	.	m-d1291-Mazais-princis-p24s3w27
 </s>
@@ -19902,7 +19902,7 @@ cīņas	ncfsg4	cīņa	m-p18922-p6s1w2
 īpaša	afsnnp	īpašs	m-p18922-p6s1w3
 uzmundrināšana	ncfsn4	uzmundrināšana	m-p18922-p6s1w4
 spēlētājiem	ncmpd1	spēlētājs	m-p18922-p6s1w5
-nav	vcnipi30ay	būt	m-p18922-p6s1w6
+nav	vanipi30ay	būt	m-p18922-p6s1w6
 bijusi	vcnpdfsnasnpn	būt	m-p18922-p6s1w7
 nepieciešama	afsnnp	nepieciešams	m-p18922-p6s1w8
 <g />
@@ -23988,7 +23988,7 @@ meit	ncfsv4	meita	m-d60-p96s1w6
 ,	zc	,	m-d60-p96s1w7
 man	pp10sdn	es	m-d60-p96s1w8
 vienam	mcmsd	viens	m-d60-p96s1w9
-bailes	ncfdn5	bailes	m-d60-p96s1w10
+bailes	ncfpn5	baile	m-d60-p96s1w10
 <g />
 .	zs	.	m-d60-p96s1w11
 </s>
@@ -29576,7 +29576,7 @@ morgs	ncmsn1	morgs	m-d185-p37s3w3
 un	cc	un	m-d185-p37s3w5
 tam	pd3msdn	tas	m-d185-p37s3w6
 allaž	r0	allaž	m-d185-p37s3w7
-jābūt	vcnd0i00an	būt	m-d185-p37s3w8
+jābūt	vand0i00an	būt	m-d185-p37s3w8
 plaši	rp	plaši	m-d185-p37s3w9
 atvērtam	vmnpdmsdpsnpn	atvērt	m-d185-p37s3w10
 <g />
@@ -29842,7 +29842,7 @@ savu	ps0msan	savs	m-p5540-p2s1w11
 mīļoto	vmnpdmsapsypn	mīļot	m-p5540-p2s1w12
 un	cc	un	m-p5540-p2s1w13
 beigās	ncfdl4	beigas	m-p5540-p2s1w14
-bijusi	vcnpdfsnasnpn	būt	m-p5540-p2s1w15
+bijusi	vanpdfsnasnpn	būt	m-p5540-p2s1w15
 tik	r0	tik	m-p5540-p2s1w16
 nokaitināta	vmnpdfsnpsnpn	nokaitināt	m-p5540-p2s1w17
 <g />
@@ -35270,7 +35270,7 @@ vai	cs	vai	m-d1291-Mazais-princis-p11s1w10
 tas	pd3msnn	tas	m-d1291-Mazais-princis-p11s1w11
 viņiem	pp3mpdn	viņš	m-d1291-Mazais-princis-p11s1w12
 iedveš	vmnip130an	iedvest	m-d1291-Mazais-princis-p11s1w13
-bailes	ncfda5	bailes	m-d1291-Mazais-princis-p11s1w14
+bailes	ncfpa5	baile	m-d1291-Mazais-princis-p11s1w14
 <g />
 .	zs	.	m-d1291-Mazais-princis-p11s1w15
 </s>
@@ -35286,7 +35286,7 @@ Kādēļ	r0	kādēļ	m-d1291-Mazais-princis-p12s1w6
 lai	q	lai	m-d1291-Mazais-princis-p12s1w7
 cepure	ncfsn5	cepure	m-d1291-Mazais-princis-p12s1w8
 iedvestu	vmnc0100an	iedvest	m-d1291-Mazais-princis-p12s1w9
-bailes	ncfda5	bailes	m-d1291-Mazais-princis-p12s1w10
+bailes	ncfpa5	baile	m-d1291-Mazais-princis-p12s1w10
 <g />
 ?	zs	?	m-d1291-Mazais-princis-p12s1w11
 <g />
@@ -39543,7 +39543,7 @@ INFORMĀCIJAI	ncfsd4	informācija	m-p3753-p48s1w1
 <s>
 Tatarčuks	npmsn1	Tatarčuks	m-p3753-p49s1w1
 ir	vanipi30an	būt	m-p3753-p49s1w2
-bijis	vanpdmsnasnpn	būt	m-p3753-p49s1w3
+bijis	vcnpdmsnasnpn	būt	m-p3753-p49s1w3
 "	zq	"	m-p3753-p49s1w4
 <g />
 Lattelecom	np0000	Lattelecom	m-p3753-p49s1w5
@@ -39953,7 +39953,7 @@ draugs	ncmsn1	draugs	m-d1291-Mazais-princis-p4s6w22
 Visi	pg0mpnn	viss	m-d1291-Mazais-princis-p4s7w1
 pieaugušie	vmnpdmpnasypn	pieaugt	m-d1291-Mazais-princis-p4s7w2
 reiz	r0	reiz	m-d1291-Mazais-princis-p4s7w3
-ir	vcnipi30an	būt	m-d1291-Mazais-princis-p4s7w4
+ir	vanipi30an	būt	m-d1291-Mazais-princis-p4s7w4
 bijuši	vcnpdmpnasnpn	būt	m-d1291-Mazais-princis-p4s7w5
 bērni	ncmpn1	bērns	m-d1291-Mazais-princis-p4s7w6
 (	zb	(	m-d1291-Mazais-princis-p4s7w7
@@ -40447,7 +40447,7 @@ atzīmē	vmnip230an	atzīmēt	m-p15076-p6s1w8
 <g />
 ,	zc	,	m-p15076-p6s1w9
 ka	cs	ka	m-p15076-p6s1w10
-ir	vcnipi30an	būt	m-p15076-p6s1w11
+ir	vanipi30an	būt	m-p15076-p6s1w11
 jābūt	vcnd0i00an	būt	m-p15076-p6s1w12
 perfektiem	ncmpd1	perfekts	m-p15076-p6s1w13
 <g />
@@ -45018,7 +45018,7 @@ faktu	ncmsa1	fakts	m-p6470-p9s1w6
 ,	zc	,	m-p6470-p9s1w7
 ka	cs	ka	m-p6470-p9s1w8
 deputātiem	ncmpd1	deputāts	m-p6470-p9s1w9
-ir	vcnipi30an	būt	m-p6470-p9s1w10
+ir	vanipi30an	būt	m-p6470-p9s1w10
 jābūt	vcnd0i00an	būt	m-p6470-p9s1w11
 bagātiem	ampdnp	bagāts	m-p6470-p9s1w12
 <g />

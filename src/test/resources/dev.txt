@@ -12986,7 +12986,7 @@ nepilnības	ncfpn4	nepilnība	m-p16457-p6s2w17
 <s>
 Jēkaba	npmsg1	Jēkabs	m-p1297-p4s1w1
 mūžs	ncmsn1	mūžs	m-p1297-p4s1w2
-nav	vcnipi30ay	būt	m-p1297-p4s1w3
+nav	vanipi30ay	būt	m-p1297-p4s1w3
 bijis	vcnpdmsnasnpn	būt	m-p1297-p4s1w4
 viegls	amsnnp	viegls	m-p1297-p4s1w5
 <g />
@@ -13367,7 +13367,7 @@ gados	ncmpl1	gads	m-p3752-p2s3w12
 uzņēmuma	ncmsg1	uzņēmums	m-p3752-p2s3w13
 klientu	ncmpg1	klients	m-p3752-p2s3w14
 skaits	ncmsn1	skaits	m-p3752-p2s3w15
-ir	vcnipi30an	būt	m-p3752-p2s3w16
+ir	vanipi30an	būt	m-p3752-p2s3w16
 bijis	vcnpdmsnasnpn	būt	m-p3752-p2s3w17
 stabils	amsnnp	stabils	m-p3752-p2s3w18
 <g />
@@ -21300,7 +21300,7 @@ pavedienu	ncmsa1	pavediens	m-d62-p34s10w18
 </s>
 <s>
 Pat	q	pat	m-d62-p34s11w1
-bailes	ncfda5	bailes	m-d62-p34s11w2
+bailes	ncfpa5	baile	m-d62-p34s11w2
 nedzirdi	vmnip32say	dzirdēt	m-d62-p34s11w3
 <g />
 .	zs	.	m-d62-p34s11w4
@@ -22785,7 +22785,7 @@ viss	pg0msnn	viss	m-p10095-p3s6w45
 notika	vmnis130an	notikt	m-p10095-p3s6w46
 kā	r0	kā	m-p10095-p3s6w47
 tam	pd3msdn	tas	m-p10095-p3s6w48
-bija	vcnisi30an	būt	m-p10095-p3s6w49
+bija	vanisi30an	būt	m-p10095-p3s6w49
 jābūt	vcnd0i00an	būt	m-p10095-p3s6w50
 <g />
 .	zs	.	m-p10095-p3s6w51
@@ -30751,12 +30751,12 @@ reiz	r0	reiz	m-d197-p140s1w4
 teica	vmnis130an	teikt	m-d197-p140s1w5
 -	zd	-	m-d197-p140s1w6
 nav	vmnipi30ay	būt	m-d197-p140s1w7
-baiļu	ncfdg5	bailes	m-d197-p140s1w8
+baiļu	ncfpg5	baile	m-d197-p140s1w8
 mirt	vmnn01000n	mirt	m-d197-p140s1w9
 <g />
 ,	zc	,	m-d197-p140s1w10
 ir	vmnipi30an	būt	m-d197-p140s1w11
-bailes	ncfdn5	bailes	m-d197-p140s1w12
+bailes	ncfpn5	baile	m-d197-p140s1w12
 nomirt	vmnn01000n	nomirt	m-d197-p140s1w13
 neatvadījušamies	vmypdmpdasnpy	atvadīties	m-d197-p140s1w14
 <g />
@@ -31769,7 +31769,7 @@ vēstures	ncfsg5	vēsture	m-p3404-p6s2w3
 <g />
 ,	zc	,	m-p3404-p6s2w4
 sievietes	ncfpn5	sieviete	m-p3404-p6s2w5
-ir	vcnipi30an	būt	m-p3404-p6s2w6
+ir	vanipi30an	būt	m-p3404-p6s2w6
 bijušas	vcnpdfpnasnpn	būt	m-p3404-p6s2w7
 tās	pd3fpnn	tā	m-p3404-p6s2w8
 <g />
@@ -34685,7 +34685,7 @@ apstākļus	ncmpa2	apstāklis	m-p134-p28s1w52
 <g />
 ,	zc	,	m-p134-p28s1w53
 kas	pr000nn	kas	m-p134-p28s1w54
-būtu	vcnc0i00an	būt	m-p134-p28s1w55
+būtu	vanc0i00an	būt	m-p134-p28s1w55
 bijuši	vcnpdmpnasnpn	būt	m-p134-p28s1w56
 par	spsa	par	m-p134-p28s1w57
 pamatu	ncmsa1	pamats	m-p134-p28s1w58
@@ -41794,7 +41794,7 @@ gadījumos	ncmpl1	gadījums	m-p14140-p4s5w4
 ,	zc	,	m-p14140-p4s5w5
 kad	r0	kad	m-p14140-p4s5w6
 dzemdības	ncfdn4	dzemdības	m-p14140-p4s5w7
-ir	vcnipi30an	būt	m-p14140-p4s5w8
+ir	vanipi30an	būt	m-p14140-p4s5w8
 bijušas	vcnpdfpnasnpn	būt	m-p14140-p4s5w9
 traumatiskas	afpnnp	traumatisks	m-p14140-p4s5w10
 <g />
