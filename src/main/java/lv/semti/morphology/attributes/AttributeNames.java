@@ -219,6 +219,7 @@ public class AttributeNames {
 	public static final String i_Mija = "Mija";
 	
 	public static final String i_ParadigmID = "Vārdgrupas nr";
+	public static final String i_ParadigmName = "Vārdgrupas kods";
 	public static final String i_LexemeID = "Leksēmas nr";
 	public static final String i_EndingID = "Galotnes nr";
 

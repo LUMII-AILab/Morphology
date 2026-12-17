@@ -38,6 +38,7 @@ public class Wordform extends AttributeValues implements Serializable{
 		addAttributes(ending);
 		addAttribute(AttributeNames.i_EndingID, Integer.toString(ending.getID()));
 		addAttribute(AttributeNames.i_ParadigmID, Integer.toString(paradigm.getID()));
+		addAttribute(AttributeNames.i_ParadigmName, paradigm.getName());
 		removeAttribute(AttributeNames.i_ParadigmProperties);
 		removeAttribute(AttributeNames.i_ParadigmSupportedDerivations);
 		

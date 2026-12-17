@@ -612,6 +612,7 @@
 
 
 <FreeAttribute LV="Vārdgrupas nr" EN="Paradigm ID"/>
+<FreeAttribute LV="Vārdgrupas kods" EN="Paradigm name"/>
 <FreeAttribute LV="Leksēmas nr" EN="Lexeme ID"/>
 <FreeAttribute LV="Galotnes nr" EN="Ending ID"/>
 <FreeAttribute LV="Pamatforma" EN="Lemma"/>

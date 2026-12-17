@@ -310,6 +310,7 @@ public class AttributeValues implements FeatureStructure, Cloneable {
 		removeAttribute(AttributeNames.i_LexemeID);
 		removeAttribute(AttributeNames.i_EndingID);
 		removeAttribute(AttributeNames.i_ParadigmID);
+		removeAttribute(AttributeNames.i_ParadigmName);
 		removeAttribute(AttributeNames.i_Source);
 		removeAttribute(AttributeNames.i_Word);
 		removeAttribute(AttributeNames.i_Mija);

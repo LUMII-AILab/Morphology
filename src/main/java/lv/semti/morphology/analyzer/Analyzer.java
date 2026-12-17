@@ -689,6 +689,7 @@ public class Analyzer extends Lexicon {
 			ArrayList<Wordform> inflections2 = generateInflections(lemma.substring(hyphen+1), nounsOnly, partFilter);
 			partFilter.removeAttribute(AttributeNames.i_Declension);
 			partFilter.removeAttribute(AttributeNames.i_ParadigmID);
+			partFilter.removeAttribute(AttributeNames.i_ParadigmName);
 			if (partFilter.isMatchingStrong(AttributeNames.i_PartOfSpeech, AttributeNames.v_Residual)) {
 				partFilter.removeAttribute(AttributeNames.i_PartOfSpeech);
 				partFilter.removeAttribute(AttributeNames.i_ResidualType);
