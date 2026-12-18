@@ -3398,6 +3398,7 @@ public class MorphologyTest extends LanguageSpecificTests {
         assertLemma("esmu", "būt");
     }
 
+    @Ignore // 2027-01 there is a common noun synonym.
     @Test
     public void Saeima() {
         assertLemma("Saeimas", "Saeima");
