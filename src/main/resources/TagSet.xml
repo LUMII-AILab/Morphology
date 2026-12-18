@@ -682,6 +682,11 @@
 	<Value LV="Jā" EN="Yes"/>
 </Attribute>
 
+<Attribute LV="Aizguvuma veids" EN="Borrowing type">
+	<Value LV="Leksiskais aizguvums" EN="Lexical borrowing"/>
+	<Value LV="Kalks" EN="Calque"/>
+</Attribute>
+
 <Attribute LV="Dialekta iezīmes" EN="Dialect markings">
 	<Value LV="Latgaliešu" EN="Latgalian"/>
 	<Value LV="Augšzemnieku" EN="Upper Latvian"/>
